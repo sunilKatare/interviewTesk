@@ -1,0 +1,13 @@
+.form-container { max-width: 400px; padding: 20px; }
+.field { margin-bottom: 15px; }
+label { display: block; font-weight: bold; }
+input, textarea { width: 100%; border: 1px solid #ccc; border-radius: 4px; padding: 5px; }
+.error { color: #d9534f; font-size: 0.85rem; margin-top: 4px; }
+
+.row { display: flex; gap: 10px; align-items: center; }
+.form-input { border: 1px solid #ddd; border-radius: 4px; padding: 8px; flex: 1; }
+
+.btn-add { background-color: #007bff; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+.btn-remove { background-color: #f44336; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+
+button:disabled { opacity: 0.5; cursor: not-allowed; }

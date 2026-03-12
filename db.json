@@ -1,0 +1,36 @@
+{
+  "recipes": [
+    {
+      "title": "asd",
+      "description": "asdasd",
+      "ratings": 1,
+      "prepTime": 1,
+      "cookTime": 1,
+      "thumbnail": "selected",
+      "id": 1
+    },
+    {
+      "title": "Ledikeni Recipe",
+      "description": "Ledikeni Recipe – A Sweet Treat with a Rich Legacy\n\nWhat is Ledikeni?\n\n",
+      "ratings": "1",
+      "prepTime": "2",
+      "cookTime": "3",
+      "thumbnail": "selected",
+      "ingredients": [
+        {
+          "quantity": "250 g",
+          "ingredientName": "Paneer"
+        },
+        {
+          "quantity": "2 Tbsp",
+          "ingredientName": "Suji/Semolina -"
+        },
+        {
+          "quantity": "2 Tbsp",
+          "ingredientName": "Powdered sugar –"
+        }
+      ],
+      "id": 2
+    }
+  ]
+}

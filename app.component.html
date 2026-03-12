@@ -1,0 +1,57 @@
+<form [formGroup]="recipeForm" (ngSubmit)="onSubmit()" class="form-container">
+  
+  <div class="field">
+    <label>Title</label>
+    <input formControlName="title" placeholder="Title">
+    <div class="error" *ngIf="hasError('title', 'required')">The Title field is required.</div>
+  </div>
+
+
+  <div class="field">
+    <label>Description</label>
+    <textarea formControlName="description" placeholder="Description"></textarea>
+    <div class="error" *ngIf="hasError('description', 'required')">The Description field is required.</div>
+  </div>
+
+
+  <div class="field">
+    <label>Ratings</label>
+    <input type="text" formControlName="ratings">
+    <div class="error" *ngIf="hasError('ratings', 'min') || hasError('ratings', 'max')">
+      The field Ratings must be between 1 and 5.
+    </div>
+  </div>
+  <div class="field">
+    <label>Preparation Time</label>
+    <input type="text" formControlName="prepTime">
+    <div class="error" *ngIf="hasError('prepTime', 'min') || hasError('prepTime', 'max')">
+      The field PreparationTime must be between 1 and 24.
+    </div>
+  </div>
+
+  <div class="field">
+    <label>Cooking Time</label>
+    <input type="text" formControlName="cookTime">
+    <div class="error" *ngIf="hasError('cookTime', 'min') || hasError('cookTime', 'max')">
+      The field CookingTime must be between 1 and 24.
+    </div>
+  </div>
+  <div class="field">
+    <input type="file" (change)="recipeForm.patchValue({thumbnail: 'selected'})">
+    <div class="error" *ngIf="hasError('thumbnail', 'required')">The Thumbnail field is required.</div>
+  </div>
+      <div formArrayName="ingredients">
+    <div *ngFor="let item of ingredients.controls; let i=index" [formGroupName]="i" class="row mb-2">
+ 
+      <input type="text" formControlName="quantity" placeholder="Quantity" class="form-input">
+
+      <input type="text" formControlName="ingredientName" placeholder="Ingredient Name" class="form-input">
+
+      <button type="button" (click)="add()" class="btn-add">Add</button>
+      <button type="button" (click)="remove(i)" class="btn-remove">Remove</button>
+      
+    </div>
+  </div>
+
+  <button type="submit">submit</button>
+</form>
